@@ -1,0 +1,8 @@
+criterion,dataset_A_selected,dataset_A_rank_of_true_M7,dataset_B_selected,dataset_B_rank_of_true_M13
+lowest chi2_nu,M9,12,M9,2
+lowest AIC,M9,12,M9,2
+lowest AICc,M9,12,M9,2
+lowest BIC,M9,12,M9,2
+"lowest AIC + penalty, no tiers",M9,8,M13,1
+"lowest BIC + penalty, no tiers",M13,8,M13,1
+"default rule: tiers, then AIC_pen (software rank)",M8,2,M13,1

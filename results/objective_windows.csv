@@ -1,0 +1,7 @@
+spectrum,test,points_removed,removed_low,removed_high,f_min_Hz,f_max_Hz,chi2_kk
+ferri_10_mmol_L,software_settings,12,0,12,10,1.048e+04,9.021e-05
+ferri_10_mmol_L,signed_Rk_plus_C,11,4,7,21.21,2.683e+04,8.442e-05
+ferri_15_mmol_L,software_settings,14,3,11,17.58,1.265e+04,6.908e-05
+ferri_15_mmol_L,signed_Rk_plus_C,6,0,6,10,3.237e+04,6.535e-05
+ferri_20_mmol_L,software_settings,14,2,12,14.56,1.048e+04,8.368e-05
+ferri_20_mmol_L,signed_Rk_plus_C,10,0,10,10,1.526e+04,9.805e-05

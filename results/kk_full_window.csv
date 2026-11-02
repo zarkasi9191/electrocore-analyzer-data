@@ -1,0 +1,4 @@
+spectrum,f_min_Hz,f_max_Hz,N,software_M20_Rk_nonneg_unweighted,signed_Rk,signed_Rk_plus_C,modulus_weighting_Rk_nonneg,modulus_weighting_signed_Rk_plus_C,M10,M15,M25,M30,first_point_removed
+ferri_10_mmol_L,10,1e+05,50,0.04109,0.01663,0.01853,0.02716,0.01029,0.04116,0.04112,0.04089,0.04112,0.04311
+ferri_15_mmol_L,10,1e+05,50,0.05023,0.02078,0.01629,0.03397,0.01242,0.05053,0.05061,0.05012,0.05002,0.04808
+ferri_20_mmol_L,10,1e+05,50,0.2329,0.1146,0.1169,0.1764,0.09419,0.2339,0.2328,0.2328,0.2328,0.239

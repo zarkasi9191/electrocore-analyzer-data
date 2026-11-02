@@ -1,0 +1,139 @@
+quantity,topic,reported value,recomputed,status
+"chi2_KK dataset A, M=20","KK validation, dataset A",2.7e-05,2.702827529565506e-05,PASS
+"chi2_KK dataset B, M=20","KK validation, dataset B",7.29e-05,7.290244467554578e-05,PASS
+"chi2_KK dataset A, M=10",KK sensitivity,2.5e-05,2.534924679997513e-05,PASS
+"chi2_KK dataset B, M=10",KK sensitivity,0.00016,0.00016043384209679057,PASS
+"chi2_KK dataset A, M=30",KK sensitivity,2.1e-05,2.107087560306323e-05,PASS
+"chi2_KK dataset B, M=30",KK sensitivity,6.4e-05,6.439533794521101e-05,PASS
+chi2_KK dataset B without two highest-frequency points,additional check,4.4e-05,4.3835357584432574e-05,PASS
+dataset A with sign-free L: chi2_KK,"KK validation, dataset A",8.4e-06,8.403110468039807e-06,PASS
+dataset A with sign-free L: L (H),"KK validation, dataset A",-5.7e-05,-5.691955281020273e-05,PASS
+"dataset B, |Z|^-1-weighted, L>=0",additional check,7e-05,7.005317239400306e-05,PASS
+"10 mmol/L, 10 Hz-100 kHz",ferri/ferrocyanide validation,0.041,0.04109220965601721,PASS
+"10 mmol/L, 10 Hz-10 kHz",ferri/ferrocyanide validation windows,7.6e-05,7.599671799305774e-05,PASS
+"15 mmol/L, 10 Hz-100 kHz",ferri/ferrocyanide validation,0.05,0.050233574970111106,PASS
+"15 mmol/L, 10 Hz-10 kHz",ferri/ferrocyanide validation windows,0.00044,0.0004378542938350617,PASS
+"15 mmol/L, 30 Hz-10 kHz",ferri/ferrocyanide validation windows,1.7e-05,1.728712582039107e-05,PASS
+"20 mmol/L, 10 Hz-100 kHz",ferri/ferrocyanide validation,0.23,0.23291468558710546,PASS
+"20 mmol/L, 10 Hz-10 kHz",ferri/ferrocyanide validation windows,0.00014,0.00014092638461172491,PASS
+"20 mmol/L, 30 Hz-10 kHz",ferri/ferrocyanide validation windows,6.1e-05,6.087396859842337e-05,PASS
+"weighted check, full window, lowest",additional check,0.027,0.027156187708258547,PASS
+"weighted check, full window, highest",additional check,0.18,0.1764409992843136,PASS
+"weighted check, validated windows, lowest",KK sensitivity,1.6e-05,1.5683633354775037e-05,PASS
+"weighted check, validated windows, highest",KK sensitivity,5.2e-05,5.239430919935411e-05,PASS
+AIC M7 (dataset A),"information criteria, dataset A",-959.998,-959.9976177380836,PASS
+AIC M8 (dataset A),"information criteria, dataset A",-976.146,-976.1460769683802,PASS
+AICc M8 (dataset A),information criteria,-975.697,-975.696638766133,PASS
+BIC M8 (dataset A),information criteria,-965.973,-965.9728978393001,PASS
+Delta AIC M8-M7,"information criteria, dataset A",-16.15,-16.148459230296567,PASS
+Delta BIC M8-M7,"dataset A, selected circuit",-13.61,-13.605164448026585,PASS
+t statistic on n,additional check,4.47,4.466099332046714,PASS
+"t-test p (t distribution, nu=89)","dataset A, selected circuit",2.3e-05,2.3304905781570926e-05,PASS
+"F statistic (1, 89)",additional check,19.0,18.953986449828285,PASS
+F-test p,additional check,3.6e-05,3.5679448650932684e-05,PASS
+"C_eff (Brug), pF","dataset A, selected circuit",31715,31715.241634816455,PASS
+R_p (ohm),additional check,494.7,494.6457521457621,PASS
+M8 R_s deviation from measured 979 Ohm (%),"dataset A, selected circuit",-0.2,-0.22826722107852637,PASS
+M8 R_1 deviation from measured 991 Ohm (%),"dataset A, selected circuit",1.1,1.1244396115640765,PASS
+C_eff deviation from measured 32.2 nF (%),"dataset A, selected circuit",-1.5,-1.505460761439581,PASS
+AIC M13 (dataset B),information criteria,-1021.41,-1021.408911770919,PASS
+dataset B R_s: deviation from measured value (%),"dataset B, parameter recovery",0.13,0.1282301359134097,PASS
+dataset B R_1: deviation from measured value (%),"dataset B, parameter recovery",-0.83,-0.8253526738893013,PASS
+dataset B C_1 (nF): deviation from measured value (%),"dataset B, parameter recovery",2.88,2.877579841870248,PASS
+dataset B R_2: deviation from measured value (%),"dataset B, parameter recovery",-2.17,-2.1663502570813953,PASS
+dataset B C_2 (nF): deviation from measured value (%),"dataset B, parameter recovery",4.23,4.230331790878106,PASS
+"Durbin-Watson, lowest component",residual diagnostics,0.09,0.09433691930925209,PASS
+"Durbin-Watson, highest component",residual diagnostics,0.17,0.1682575277814149,PASS
+"excess kurtosis, lowest",residual diagnostics,3.4,3.4064475596481554,PASS
+"excess kurtosis, highest",residual diagnostics,11.7,11.682376287728486,PASS
+"Q-Q R^2, lowest",additional check,0.55,0.5480794949364366,PASS
+"Shapiro-Wilk p, largest (reported: p <= 1e-4)",residual diagnostics,0.0001,9.907685585171136e-05,PASS
+dataset_A: software_M20_Rk_nonneg_unweighted,KK sensitivity,2.7e-05,2.702827529565506e-05,PASS
+dataset_B: software_M20_Rk_nonneg_unweighted,KK sensitivity,7.29e-05,7.290244467554578e-05,PASS
+ferri_10_mmol_L: software_M20_Rk_nonneg_unweighted,KK sensitivity,7.6e-05,7.599671799305774e-05,PASS
+ferri_15_mmol_L: software_M20_Rk_nonneg_unweighted,KK sensitivity,1.73e-05,1.728712582039107e-05,PASS
+ferri_20_mmol_L: software_M20_Rk_nonneg_unweighted,KK sensitivity,6.09e-05,6.087396859842337e-05,PASS
+dataset_A: signed_Rk,KK sensitivity,4.36e-06,4.3565428211371125e-06,PASS
+dataset_B: signed_Rk,KK sensitivity,2.91e-05,2.9099606158810117e-05,PASS
+ferri_10_mmol_L: signed_Rk,KK sensitivity,9.8e-05,9.802831353625613e-05,PASS
+ferri_15_mmol_L: signed_Rk,KK sensitivity,1.26e-05,1.2569500716255267e-05,PASS
+ferri_20_mmol_L: signed_Rk,KK sensitivity,3.96e-05,3.96286200183879e-05,PASS
+dataset_A: signed_Rk_plus_C,KK sensitivity,4.36e-06,4.356928107077688e-06,PASS
+dataset_B: signed_Rk_plus_C,KK sensitivity,2.91e-05,2.9101690123936877e-05,PASS
+ferri_10_mmol_L: signed_Rk_plus_C,KK sensitivity,0.000116,0.00011568196644734635,PASS
+ferri_15_mmol_L: signed_Rk_plus_C,KK sensitivity,9.69e-06,9.692179230929385e-06,PASS
+ferri_20_mmol_L: signed_Rk_plus_C,KK sensitivity,3.74e-05,3.7398552320680596e-05,PASS
+dataset_A: modulus_weighting_Rk_nonneg,KK sensitivity,2.56e-05,2.564880642894738e-05,PASS
+dataset_B: modulus_weighting_Rk_nonneg,KK sensitivity,7.01e-05,7.005317239104102e-05,PASS
+ferri_10_mmol_L: modulus_weighting_Rk_nonneg,KK sensitivity,5.24e-05,5.239430919935411e-05,PASS
+ferri_15_mmol_L: modulus_weighting_Rk_nonneg,KK sensitivity,1.57e-05,1.5683633354775037e-05,PASS
+ferri_20_mmol_L: modulus_weighting_Rk_nonneg,KK sensitivity,1.57e-05,1.5711199234396077e-05,PASS
+dataset_A: modulus_weighting_signed_Rk_plus_C,KK sensitivity,4.19e-06,4.194752693729745e-06,PASS
+dataset_B: modulus_weighting_signed_Rk_plus_C,KK sensitivity,2.85e-05,2.847277532966255e-05,PASS
+ferri_10_mmol_L: modulus_weighting_signed_Rk_plus_C,KK sensitivity,2.3e-05,2.2993489393399454e-05,PASS
+ferri_15_mmol_L: modulus_weighting_signed_Rk_plus_C,KK sensitivity,4.6e-06,4.600130077347138e-06,PASS
+ferri_20_mmol_L: modulus_weighting_signed_Rk_plus_C,KK sensitivity,9.47e-06,9.467130473206428e-06,PASS
+dataset_A: M10,KK sensitivity,2.53e-05,2.534924679997513e-05,PASS
+dataset_B: M10,KK sensitivity,0.00016,0.00016043384209679057,PASS
+ferri_10_mmol_L: M10,KK sensitivity,7.99e-05,7.991611957890644e-05,PASS
+ferri_15_mmol_L: M10,KK sensitivity,2.49e-05,2.4909277742718437e-05,PASS
+ferri_20_mmol_L: M10,KK sensitivity,6.2e-05,6.202659225513319e-05,PASS
+dataset_A: M15,KK sensitivity,6.48e-05,6.478709968885095e-05,PASS
+dataset_B: M15,KK sensitivity,0.000114,0.00011367562398908265,PASS
+ferri_10_mmol_L: M15,KK sensitivity,7.85e-05,7.847459613697677e-05,PASS
+ferri_15_mmol_L: M15,KK sensitivity,1.77e-05,1.7749380289407643e-05,PASS
+ferri_20_mmol_L: M15,KK sensitivity,6.16e-05,6.155861670934239e-05,PASS
+dataset_A: M25,KK sensitivity,1.87e-05,1.870273344816644e-05,PASS
+dataset_B: M25,KK sensitivity,6.34e-05,6.336838382798907e-05,PASS
+ferri_10_mmol_L: M25,KK sensitivity,7.84e-05,7.836130530966246e-05,PASS
+ferri_15_mmol_L: M25,KK sensitivity,1.69e-05,1.6886765671106186e-05,PASS
+ferri_20_mmol_L: M25,KK sensitivity,6.11e-05,6.111440213126673e-05,PASS
+dataset_A: M30,KK sensitivity,2.11e-05,2.107087560306323e-05,PASS
+dataset_B: M30,KK sensitivity,6.44e-05,6.439533794521101e-05,PASS
+ferri_10_mmol_L: M30,KK sensitivity,7.68e-05,7.678725179980542e-05,PASS
+ferri_15_mmol_L: M30,KK sensitivity,1.73e-05,1.731202331016631e-05,PASS
+ferri_20_mmol_L: M30,KK sensitivity,6.08e-05,6.0833349409238405e-05,PASS
+dataset_A: first_point_removed,KK sensitivity,3.18e-05,3.177066180396256e-05,PASS
+dataset_B: first_point_removed,KK sensitivity,7.26e-05,7.261937416377363e-05,PASS
+ferri_10_mmol_L: first_point_removed,KK sensitivity,8.75e-05,8.753676991755976e-05,PASS
+ferri_15_mmol_L: first_point_removed,KK sensitivity,1.94e-05,1.943535075958319e-05,PASS
+ferri_20_mmol_L: first_point_removed,KK sensitivity,6.36e-05,6.363000911298586e-05,PASS
+dataset_A: sigma_hat_percent,KK sensitivity,0.031,0.030521550960968008,PASS
+dataset_B: sigma_hat_percent,KK sensitivity,0.029,0.028881359064086426,PASS
+ferri_10_mmol_L: sigma_hat_percent,KK sensitivity,0.1,0.10278950948802597,PASS
+ferri_15_mmol_L: sigma_hat_percent,KK sensitivity,0.055,0.054959217824063517,PASS
+ferri_20_mmol_L: sigma_hat_percent,KK sensitivity,0.044,0.043684134046912744,PASS
+dataset_A: chi2_kk_over_2sigma2,KK sensitivity,145,145.06917486068167,PASS
+dataset_B: chi2_kk_over_2sigma2,KK sensitivity,437,436.99537899881307,PASS
+ferri_10_mmol_L: chi2_kk_over_2sigma2,KK sensitivity,36,35.96393915909551,PASS
+ferri_15_mmol_L: chi2_kk_over_2sigma2,KK sensitivity,29,28.6161834158214,PASS
+ferri_20_mmol_L: chi2_kk_over_2sigma2,KK sensitivity,159,159.49760205198507,PASS
+"10 mmol/L objective window, lower limit (Hz)",objective window rule,10.0,10.0,PASS
+"10 mmol/L objective window, upper limit (Hz)",objective window rule,10481,10481.13134154685,PASS
+"15 mmol/L objective window, lower limit (Hz)",objective window rule,17.6,17.57510624854792,PASS
+"15 mmol/L objective window, upper limit (Hz)",objective window rule,12649,12648.55216855296,PASS
+"20 mmol/L objective window, lower limit (Hz)",objective window rule,14.6,14.56348477501244,PASS
+"20 mmol/L objective window, upper limit (Hz)",objective window rule,10481,10481.13134154685,PASS
+"objective window with signed R_k + C, lowest upper limit (kHz)",ferri/ferrocyanide validation,15,15.264179671752299,PASS
+"objective window with signed R_k + C, highest upper limit (kHz)",ferri/ferrocyanide validation,32,32.3745754281764,PASS
+ferri_10_mmol_L: first-ranked circuit (archived search output),ferri/ferrocyanide model search,M15,M15,PASS
+ferri_10_mmol_L: AIC_pen of first-ranked circuit (archived),ferri/ferrocyanide model search,-559.84,-559.84,PASS
+ferri_15_mmol_L: first-ranked circuit (archived search output),ferri/ferrocyanide model search,M4,M4,PASS
+ferri_15_mmol_L: AIC_pen of first-ranked circuit (archived),ferri/ferrocyanide model search,-565.3,-565.3,PASS
+ferri_20_mmol_L: first-ranked circuit (archived search output),ferri/ferrocyanide model search,M9,M9,PASS
+ferri_20_mmol_L: AIC_pen of first-ranked circuit (archived),ferri/ferrocyanide model search,-610.18,-610.18,PASS
+dataset A: circuit selected by lowest chi2_nu,selection-criterion comparison,M9,M9,PASS
+dataset B: circuit selected by lowest chi2_nu,selection-criterion comparison,M9,M9,PASS
+dataset A: circuit selected by lowest AIC,selection-criterion comparison,M9,M9,PASS
+dataset B: circuit selected by lowest AIC,selection-criterion comparison,M9,M9,PASS
+dataset A: circuit selected by lowest AICc,selection-criterion comparison,M9,M9,PASS
+dataset B: circuit selected by lowest AICc,selection-criterion comparison,M9,M9,PASS
+dataset A: circuit selected by lowest BIC,selection-criterion comparison,M9,M9,PASS
+dataset B: circuit selected by lowest BIC,selection-criterion comparison,M9,M9,PASS
+"dataset A: circuit selected by lowest AIC + penalty, no tiers",selection-criterion comparison,M9,M9,PASS
+"dataset B: circuit selected by lowest AIC + penalty, no tiers",selection-criterion comparison,M13,M13,PASS
+"dataset A: circuit selected by lowest BIC + penalty, no tiers",selection-criterion comparison,M13,M13,PASS
+"dataset B: circuit selected by lowest BIC + penalty, no tiers",selection-criterion comparison,M13,M13,PASS
+"dataset A: circuit selected by default rule: tiers, then AIC_pen (software rank)",selection-criterion comparison,M8,M8,PASS
+"dataset B: circuit selected by default rule: tiers, then AIC_pen (software rank)",selection-criterion comparison,M13,M13,PASS
+dataset A: AIC_pen advantage of M9 over M8 without tiers,selection-criterion comparison,184.6,184.62885668351214,PASS

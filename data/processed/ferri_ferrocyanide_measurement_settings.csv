@@ -1,0 +1,4 @@
+concentration_mmol_L,timestamp,f_start_Hz,f_stop_Hz,amplitude_mV,dc_bias_mV,points,R_TIA,PGA,duration_s,calibration_factor,KCl_mol_L,temperature_degC
+10,2026-09-17 12:32:50,10,100000,10,0,50,1k,1.5,74.5209789276123,0.02,0.1,29-31
+15,2026-09-17 12:47:50,10,100000,10,0,50,1k,1.5,86.98603701591492,0.02,0.1,29-31
+20,2026-09-17 12:36:38,10,100000,10,0,50,1k,1.5,75.262286901474,0.02,0.1,29-31

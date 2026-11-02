@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite this release."
+title: "ElectroCore Analyzer: supplementary data and analysis scripts"
+type: dataset
+version: "4.1.0"
+date-released: "2026-11-02"
+repository-code: "https://github.com/zarkasi9191/electrocore-analyzer-data"
+authors:
+  - family-names: Zarkasi
+    given-names: Ahmad
+    affiliation: "Universitas Brawijaya; Mulawarman University"
+  - family-names: Santoso
+    given-names: Didik R.
+    affiliation: "Universitas Brawijaya"
+    orcid: "https://orcid.org/0000-0003-3430-1744"
+  - family-names: Naba
+    given-names: Agus
+    affiliation: "Universitas Brawijaya"
+  - name: Masruroh
+    affiliation: "Universitas Brawijaya"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - electrochemical impedance spectroscopy
+  - Kramers-Kronig relations
+  - equivalent circuits
+  - model selection
+  - parameter identifiability
+  - low-cost potentiostat

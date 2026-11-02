@@ -1,0 +1,10 @@
+spectrum,window,f_min_Hz,f_max_Hz,N,first_ranked,first_ranked_ratio_to_kk,supported_set,M4_Rct_ohm,M4_Rct_SE_ohm,M4_Rct_times_c_kohm_mmol_L
+ferri_10_mmol_L,manual (Table 2),10.0,8685.0,37,M15,10.7,M15,2739,,27.4
+ferri_10_mmol_L,"objective, software KK",10.0,10481.0,38,M4,5.52,M4,2719,28,27.2
+ferri_10_mmol_L,"objective, signed R_k + C",21.2,26827.0,39,M14,1.13,M14,2359,77,23.6
+ferri_15_mmol_L,manual (Table 2),30.9,8685.0,31,M4,11.2,M4,1539,18,23.1
+ferri_15_mmol_L,"objective, software KK",17.6,12649.0,36,M4,8.81,M4,1557,22,23.3
+ferri_15_mmol_L,"objective, signed R_k + C",10.0,32375.0,44,M9,0.505,M9,1471,46,22.1
+ferri_20_mmol_L,manual (Table 2),30.9,8685.0,31,M9,1.19,M9,903,7,18.1
+ferri_20_mmol_L,"objective, software KK",14.6,10481.0,36,M9,1.56,M9,906,6,18.1
+ferri_20_mmol_L,"objective, signed R_k + C",10.0,15264.0,40,M9,1.1,M9,894,8,17.9
