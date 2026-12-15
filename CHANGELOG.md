@@ -2,13 +2,6 @@
 
 The measured data in `data/raw/` are identical in all versions.
 
-## 4.1.1 (unreleased)
-
-Corrected
-- README: the component values of the passive networks were measured with ElectroCore Analyzer itself,
-  not with a HunStat2 potentiostat (HunStat2 is the open design from which the analogue circuit was
-  adapted). Data, scripts and results are unchanged.
-
 ## 4.1.0 (2026-11-02)
 
 First release in the repository `zarkasi9191/electrocore-analyzer-data`. Content identical to 3.1.0
