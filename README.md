@@ -113,8 +113,8 @@ at inspection (instrument range boundary); the export contains the 47 retained p
 **Dataset B.** Rs–(R1 ∥ C1)–(R2 ∥ C2); Rs = 997 Ω, R1 = 991 Ω, R2 = 998 Ω, C1 = 466 nF, C2 = 32.2 nF;
 50 points, 10 Hz–100 kHz. In the export the 466 nF arc is named `Rct`/`Cdl` and the 32.2 nF arc
 `R2`/`C2` (capacitances in pF); the description above calls them R1/C1 and R2/C2.
-The component values of both networks were determined with a HunStat2 potentiostat and are not
-traceably calibrated.
+The component values of both networks were measured with ElectroCore Analyzer itself (no second
+instrument was used) and are not traceably calibrated; they serve only as an internal consistency check.
 
 **Ferri/ferrocyanide.** Equimolar K3[Fe(CN)6]/K4[Fe(CN)6] at 10, 15 and 20 mmol/L in 0.1 mol/L KCl,
 prepared from 100 mmol/L stock solutions, measured at 29–31 °C on a planar copper three-electrode
